@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joya Khan • Automation Tester Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Welcome typing animation -->
+  <div id="welcome">Welcome to Joya Khan Portfolio</div>
+
+  <!-- Main portfolio content -->
+  <div id="portfolio" aria-hidden="true">
+    <header>
+      <h1>Joya Khan</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am a dedicated Software Test Engineer specializing in automation testing with strong expertise in Java, Selenium WebDriver, and hybrid framework design. With an academic background in MCA and practical experience from internships and personal projects, I aim to deliver scalable automation solutions that enhance software quality. Passionate about continuous learning, I enjoy exploring new tools, refining test strategies, and collaborating in Agile teams.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <h3>Testing & Quality Assurance</h3>
+        <ul>
+          <li>Manual Testing: Functional, Regression, Smoke, Integration, System, Ad-hoc, Compatibility, I18N & L10N Testing</li>
+          <li>Automation Testing: Selenium WebDriver, TestNG, Maven, Cucumber (BDD), Hybrid Framework Development</li>
+          <li>Test Management: Test Case Design, Execution, Bug Tracking (Jira, Bugzilla, QC)</li>
+          <li>Agile Practices: Scrum, Sprint Planning, Daily Stand-ups, Retrospectives</li>
+        </ul>
+
+        <h3>Programming & Databases</h3>
+        <ul>
+          <li>Java: Core Java (OOP, Collections, Exception Handling, File I/O)</li>
+          <li>SQL: Queries, Joins, Subqueries, CRUD Operations, Normalization</li>
+          <li>Tools & IDEs: Eclipse IDE, Oracle SQL*Plus, Git</li>
+        </ul>
+
+        <h3>Reporting & Logging</h3>
+        <ul>
+          <li>Log4j (Logging)</li>
+          <li>ExtentReports (Test Reporting)</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+          <h3>Hybrid Automation Framework using Java, Selenium & TestNG</h3>
+          <ul>
+            <li>Architected and developed a scalable hybrid automation framework integrating Selenium WebDriver with TestNG and Maven for test management.</li>
+            <li>Implemented Behavior-Driven Development (BDD) using Cucumber with Gherkin syntax to create readable and maintainable test cases.</li>
+            <li>Integrated Log4j for detailed logging and ExtentReports for comprehensive HTML test reports.</li>
+            <li>Enabled parallel and cross-browser testing to optimize test execution time, resulting in a 30% reduction in maintenance effort.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <h3>Functional Testing of E-commerce Web Modules (Internship)</h3>
+          <ul>
+            <li>Executed manual functional, regression, and smoke testing on e-commerce web modules to ensure quality and usability.</li>
+            <li>Reported defects using Jira and collaborated closely with developers to validate bug fixes and improve product stability.</li>
+            <li>Designed comprehensive test cases and maintained detailed documentation throughout the testing lifecycle.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact form section (Want to Hire Me) -->
+      <section class="contact-box" id="contact">
+        <h2>Want to Hire Me?</h2>
+        <form id="contact-form">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="3" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Joya Khan. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- EmailJS library -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
